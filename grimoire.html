@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grimoire Cinta 🎀</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="grimoire.css">
+</head>
+<body>
+  <div id="petals"></div>
+  <canvas id="fx"></canvas>
+
+  <!-- Opsional: taruh lagu di music/lagu.mp3 (bunyi setelah buku dibuka) -->
+  <audio id="bgm" src="music/lagu.mp3" loop></audio>
+  <button id="musicBtn" class="hidden" aria-label="Musik">🎵</button>
+
+  <main id="stage">
+    <div id="book"></div>
+    <nav id="nav">
+      <button id="prev" aria-label="Sebelumnya">‹</button>
+      <div id="dots"></div>
+      <button id="next" aria-label="Berikutnya">›</button>
+    </nav>
+    <p id="hint">Ketuk buku untuk membukanya ✨</p>
+  </main>
+
+  <script src="grimoire.js"></script>
+</body>
+</html>
